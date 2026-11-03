@@ -1,0 +1,509 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #222;
+    background: #fff;
+}
+
+
+/* =========================
+   UNIVERSITY HEADER
+========================= */
+
+.university-header {
+    height: 110px;
+    background-color: #536321;
+    color: #f4f2e8;
+}
+
+.header-content {
+    height: 100%;
+    padding: 0 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.university-title {
+    flex: 1;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    text-align: center;
+
+    border-bottom: 2px solid white;
+    padding-bottom: 15px;
+}
+
+.university-logo {
+    font-size: 45px;
+    margin-left: 20px;
+}
+
+
+/* =========================
+   RED ACCENT BAR
+========================= */
+
+.red-bar {
+    height: 27px;
+    background-color: #c41230;
+}
+
+
+/* =========================
+   UTILITY NAVIGATION
+========================= */
+
+.utility-navigation {
+    height: 38px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 10px;
+    padding: 0 30px;
+
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.utility-navigation a {
+    color: #222;
+    text-decoration: none;
+}
+
+.utility-navigation a:hover {
+    color: #c41230;
+}
+
+
+/* =========================
+   PAGE LAYOUT
+========================= */
+
+.page-container {
+    display: grid;
+
+    grid-template-columns: 28% 72%;
+
+    min-height: 1095px;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+    background: #f4f4f4;
+
+    border-right: 2px solid #c4c7b7;
+
+    padding: 20px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main-navigation {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-navigation a {
+    display: block;
+
+    padding: 17px 18px 12px;
+
+    border-bottom: 2px solid #596a2c;
+
+    color: #333;
+    text-decoration: none;
+
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.main-navigation a:hover {
+    color: #c41230;
+    background: #e9e9e9;
+}
+
+
+/* =========================
+   LOGIN SECTION
+========================= */
+
+.login-links {
+    margin-bottom: 50px;
+}
+
+.login-item {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 5px;
+}
+
+.login-item:first-child {
+    border-bottom: 2px dotted #444;
+}
+
+.humis-logo {
+    font-size: 60px;
+    font-weight: bold;
+    line-height: 1;
+
+    color: #c41230;
+}
+
+.cis-logo {
+    font-size: 40px;
+    color: #666;
+}
+
+.login-description strong {
+    font-size: 14px;
+}
+
+.login-description p {
+    font-size: 13px;
+    line-height: 1.2;
+}
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+.main-content {
+    display: grid;
+
+    grid-template-columns: 32% 68%;
+
+    padding: 40px 35px 50px;
+
+    min-width: 0;
+}
+
+
+/* =========================
+   FACULTY DIRECTORY
+========================= */
+
+.faculty-directory {
+    position: relative;
+
+    padding-right: 25px;
+
+    border-right: 2px dashed #333;
+}
+
+.faculty-directory h1 {
+    color: #c41230;
+
+    font-size: 23px;
+
+    margin-bottom: 8px;
+}
+
+.directory-section {
+    margin-bottom: 15px;
+}
+
+.directory-section h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.directory-section a {
+    display: block;
+
+    margin: 0 0 8px 15px;
+
+    color: #b72842;
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+.directory-section a:hover {
+    text-decoration: underline;
+}
+
+.directory-section .directory-link {
+    margin-left: 0;
+    color: #333;
+}
+
+
+/* =========================
+   STAFF CONTACTS
+========================= */
+
+.staff-contacts {
+    position: absolute;
+
+    left: 0;
+    right: 20px;
+    bottom: 0;
+}
+
+.contact-person {
+    margin-bottom: 20px;
+
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.contact-person strong {
+    display: block;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-person em {
+    display: block;
+
+    font-weight: bold;
+    font-style: italic;
+}
+
+.contact-person p {
+    margin-top: 2px;
+}
+
+
+/* =========================
+   FACULTY PROFILE
+========================= */
+
+.faculty-profile {
+    padding-left: 35px;
+
+    min-width: 0;
+}
+
+.faculty-profile h2 {
+    color: #c41230;
+
+    font-size: 24px;
+
+    margin-bottom: 35px;
+}
+
+.profile-article {
+    font-size: 18px;
+    line-height: 1.12;
+
+    text-align: justify;
+}
+
+.profile-article h3 {
+    display: inline;
+    font-size: 23px;
+}
+
+.faculty-name {
+    color: #c41230;
+    font-weight: bold;
+}
+
+.separator {
+    color: #c41230;
+}
+
+.profile-article p {
+    margin-bottom: 4px;
+}
+
+
+/* =========================
+   FACULTY PHOTO
+========================= */
+
+.faculty-photo {
+    float: right;
+
+    width: 280px;
+    height: 325px;
+
+    object-fit: cover;
+
+    margin: 8px 0 15px 15px;
+
+    border-radius: 20px;
+}
+
+
+/* =========================
+   PROFILE LINK
+========================= */
+
+.view-profile {
+    display: block;
+
+    text-align: right;
+
+    color: #b72842;
+    text-decoration: none;
+
+    font-size: 15px;
+}
+
+.view-profile:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   BOTTOM LINKS
+========================= */
+
+.bottom-links {
+    text-align: right;
+
+    padding: 15px 10px;
+
+    font-family: Georgia, serif;
+    font-size: 12px;
+}
+
+.bottom-links a {
+    color: #333;
+    text-decoration: none;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    height: 35px;
+
+    background-color: #536321;
+    color: #eee;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+    .page-container {
+        grid-template-columns: 240px 1fr;
+    }
+
+    .main-content {
+        grid-template-columns: 35% 65%;
+        padding: 30px 20px;
+    }
+
+    .faculty-profile {
+        padding-left: 20px;
+    }
+
+    .faculty-photo {
+        width: 200px;
+        height: 250px;
+    }
+
+    .profile-article {
+        font-size: 16px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .university-title {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .page-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 2px solid #c4c7b7;
+    }
+
+    .login-links {
+        display: none;
+    }
+
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        padding: 25px 20px;
+    }
+
+    .faculty-directory {
+        border-right: none;
+        border-bottom: 2px dashed #333;
+
+        padding: 0 0 25px;
+    }
+
+    .staff-contacts {
+        position: static;
+        margin-top: 30px;
+    }
+
+    .faculty-profile {
+        padding: 30px 0;
+    }
+
+    .faculty-photo {
+        width: 45%;
+        height: auto;
+    }
+
+    .utility-navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        height: auto;
+        padding: 10px;
+    }
+
+    footer {
+        height: auto;
+        padding: 15px;
+        font-size: 9px;
+    }
+
+}

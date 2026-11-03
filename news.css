@@ -1,0 +1,288 @@
+/* --- Core Resets & Fonts --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+a {
+    color: #a30000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Banner Header System --- */
+.institution-header {
+    background-color: #3b4632; /* Vintage deep moss/olive green tone */
+    color: #ffffff;
+    padding: 18px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.institution-header .dept-title {
+    color: #e5e5cc;
+}
+
+.institution-header .divider {
+    margin: 0 8px;
+    color: #55634a;
+}
+
+/* Accent Lines */
+.crimson-bar {
+    background-color: #bc001d; /* Solid vibrant crimson line block */
+    height: 25px;
+    width: 100%;
+}
+
+.sub-nav {
+    padding: 12px 0;
+    font-size: 11px;
+    color: #888888;
+    letter-spacing: 1px;
+}
+
+.sub-nav a {
+    color: #444444;
+    margin: 0 4px;
+}
+
+.u-shield {
+    background-color: #111;
+    color: #fff;
+    padding: 1px 5px;
+    font-weight: bold;
+    font-size: 11px;
+    border-radius: 2px;
+    margin-left: 5px;
+}
+
+.right-align {
+    text-align: right;
+}
+
+/* --- Three-Column Grid Setup --- */
+.main-layout {
+    display: grid;
+    grid-template-columns: 210px 180px 1fr;
+    gap: 25px;
+    padding-top: 25px;
+    padding-bottom: 80px;
+    min-height: 600px;
+}
+
+/* --- Column 1: Navigation Options --- */
+.side-menu a {
+    display: block;
+    color: #555555;
+    padding: 8px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #c2c2b3; /* Fine horizontal lines separating links */
+    margin-bottom: 4px;
+}
+
+.side-menu a.active {
+    color: #111111;
+    font-weight: bold;
+}
+
+/* Bottom Logins aligned structurally */
+.login-links {
+    margin-top: 240px;
+}
+
+.login-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 18px;
+    font-size: 11px;
+    color: #444;
+}
+
+.login-item a {
+    font-weight: bold;
+    color: #000;
+}
+
+.login-logo {
+    font-weight: bold;
+    font-size: 24px;
+    margin-right: 12px;
+    line-height: 1;
+}
+
+.login-logo.crimson { color: #bc001d; }
+.login-logo.grey { color: #777777; }
+.login-logo sub { font-size: 9px; font-weight: normal; }
+
+/* --- Column 2: Page Subtitles --- */
+.submenu-column {
+    border-right: 1px dashed #666666; /* The fine dotted/dashed vertical divider */
+    padding-right: 15px;
+}
+
+.section-title-crimson {
+    color: #bc001d;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.nested-links {
+    list-style: none;
+    padding-left: 2px;
+}
+
+.nested-links li {
+    margin-bottom: 6px;
+}
+
+.nested-links a {
+    color: #555555;
+    font-size: 12px;
+}
+
+.nested-links a.active-sub {
+    color: #000000;
+    font-weight: bold;
+}
+
+/* --- Column 3: Main Dynamic Content Area --- */
+.content-column {
+    padding-left: 10px;
+}
+
+.calendar-header {
+    margin-bottom: 20px;
+}
+
+.calendar-icon-wrap {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.calendar-icon-c {
+    background-color: #bc001d;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    margin-right: 8px;
+}
+
+.calendar-link {
+    font-weight: bold;
+    color: #bc001d;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.event-meta {
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.event-date {
+    font-weight: bold;
+    color: #222222;
+}
+
+.event-location, .event-time {
+    font-weight: bold;
+    color: #444444;
+}
+
+/* Image Placement Details */
+.inline-thumbnail-wrap {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+.event-thumbnail {
+    border: 1px solid #999999;
+    padding: 3px;
+    background: #ffffff;
+}
+
+.event-title {
+    font-size: 13px;
+    font-weight: bold;
+    color: #000000;
+}
+
+.event-speaker {
+    font-style: italic;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.event-paragraph {
+    text-align: justify;
+    font-size: 12px;
+    color: #222222;
+    margin-bottom: 25px;
+}
+
+.download-link {
+    color: #bc001d;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+/* --- Global Footnotes Area --- */
+.main-footer {
+    font-size: 10px;
+    width: 100%;
+}
+
+.footer-meta {
+    text-align: right;
+    padding-bottom: 8px;
+    color: #777777;
+}
+
+.footer-meta a {
+    color: #555555;
+}
+
+.footer-address {
+    background-color: #3b4632;
+    color: #9cb093;
+    text-align: center;
+    padding: 12px 0;
+    letter-spacing: 1px;
+}

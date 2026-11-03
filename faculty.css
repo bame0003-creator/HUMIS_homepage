@@ -1,0 +1,242 @@
+/* --- Global Resets & Variables --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: #800000;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Layout Header & Sub-Nav --- */
+.institution-header {
+    background-color: #3c4839; /* Dark Olive tone */
+    color: #ffffff;
+    padding: 12px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.institution-header .dept-title {
+    color: #dcdcc3;
+}
+
+.institution-header .divider {
+    margin: 0 10px;
+    color: #61705e;
+}
+
+.sub-nav {
+    border-bottom: 4px solid #8a0000; /* Dark Crimson Line */
+    padding: 10px 0;
+    font-size: 11px;
+    color: #666;
+}
+
+.sub-nav a {
+    color: #333;
+    margin: 0 5px;
+}
+
+.right-align {
+    text-align: right;
+}
+
+/* --- Main Layout Split --- */
+.main-layout {
+    display: grid;
+    grid-template-columns: 240px 240px 1fr;
+    gap: 30px;
+    padding-top: 30px;
+    padding-bottom: 50px;
+}
+
+/* --- Sidebar System --- */
+.side-menu a {
+    display: block;
+    background-color: #f4f4ec;
+    color: #444;
+    padding: 10px 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 11px;
+    border-bottom: 1px solid #dcdcc8;
+}
+
+.side-menu a.active {
+    background-color: #e5e5d8;
+    color: #000;
+}
+
+.login-links {
+    margin-top: 40px;
+}
+
+.login-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    font-size: 11px;
+}
+
+.login-logo {
+    font-weight: bold;
+    font-size: 24px;
+    margin-right: 10px;
+    line-height: 1;
+}
+
+.login-logo.crimson { color: #8a0000; }
+.login-logo.grey { color: #555555; }
+.login-logo sub { font-size: 9px; }
+
+/* --- Directory Column --- */
+.section-title-crimson {
+    color: #8a0000;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 1px transparent;
+}
+
+.submenu-group h3 {
+    font-size: 13px;
+    color: #8a0000;
+    margin-bottom: 8px;
+}
+
+.nested-links {
+    list-style: none;
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.nested-links li {
+    margin-bottom: 4px;
+}
+
+.nested-links a {
+    color: #8a0000;
+}
+
+.nested-links a.active-profile {
+    color: #aa6666;
+}
+
+.inline-links {
+    border-top: 1px solid #dddddd;
+    padding-top: 10px;
+}
+
+.leadership-list {
+    margin-top: 40px;
+}
+
+.contact-card {
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+
+.contact-card h4 {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+}
+
+.contact-card .title {
+    font-style: italic;
+    font-weight: bold;
+    color: #444;
+}
+
+/* --- Bio / Profile Column --- */
+.directory-column {
+    border-right: 1px dotted #999999;
+    padding-right: 15px;
+}
+
+.faculty-profile {
+    margin-top: 20px;
+}
+
+.profile-header {
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    color: #8a0000;
+    display: inline;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.profile-meta {
+    font-weight: normal;
+    color: #333;
+}
+
+.profile-img-wrap {
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    padding: 4px;
+    background: #fff;
+}
+
+.profile-content p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 12px;
+}
+
+.view-page-link {
+    display: block;
+    text-align: right;
+    color: #8a0000;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+/* --- Footer Layout --- */
+.main-footer {
+    font-size: 11px;
+    text-align: center;
+}
+
+.footer-meta {
+    text-align: right;
+    padding-bottom: 10px;
+    color: #666;
+}
+
+.footer-meta a {
+    color: #333;
+}
+
+.footer-address {
+    background-color: #3c4839;
+    color: #b3bfae;
+    padding: 15px 0;
+    letter-spacing: 0.5px;
+}
